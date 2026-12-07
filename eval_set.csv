@@ -1,0 +1,21 @@
+﻿id,question,type,expected_answer,source,page
+1,What is the standard deviation?,answerable,standard deviation is the square root of variance,BAD702-module-1-pdf,9
+2,What is variance?,answerable,variance is an average of the squared deviations,BAD702-module-1-pdf,9
+3,What is the interquartile range?,answerable,the difference between the 75th percentile and the 25th percentile ,BAD702-module-1-textbook,8
+4,What is a trimmed mean?,answerable,the average of all values after dropping a fixed number of the smallest and largest values,BAD702-module-1-textbook,2
+5,What is the median absolute deviation?,answerable,the median of the absolute deviations from the median ,BAD702-module-1-textbook,8
+6,What is a percentile?,answerable, the value such that P percent of the values take on this value or less and (100-P) percent take on this value or more,BAD702-module-1-textbook,11
+7,How is the median different from the mean?,answerable,the mean uses all values and is pulled by extreme values while the median is just the middle value of the sorted data,BAD702-module-1-pdf,7
+8,Why is the median robust to outliers?,answerable,it depends only on the middle of the sorted data so extreme values barely change it,BAD702-module-1-pdf,7
+9,Why do we divide by n - 1 when computing variance?,answerable,if you use the intuitive denominator of n in the variance formula you will underestimate the true value of variance and the standard deviation in the popultaion however if you divide by n-1 instead of n the variance becomes an unbiased estimate ,BAD702-module-1-textbook,9
+10,Why is the standard deviation easier to interpret than variance?,answerable,the standard deviation is much easier to interpret than the varience since it is on the same scale as the original data,BAD702-module-1-textbook,9
+11,What is a weighted mean and when is it used?,answerable,the sum of all values times a weight divided by the sum of the weights used when some values are intrinsically more variable than other and highly variable observations are given lower weight or when data collected does not equally represent the different groups that we are interested in measuring,BAD702-module-1-textbook,4
+12,What does a boxplot show?,answerable,clear visual summary of datasets distribution ,BAD702-module-1-pdf,12
+13,What is a frequency table?,answerable,a tally of the count of numeric data values that fall into a set of intervals,BAD702-module-1-textbook,13
+14,How is a histogram different from a bar chart?,answerable,bar charts display separate categories with spaced bars while histograms show continuos numeric data with adjacent bars,BAD702-module-1-pdf,16
+15,What does a correlation coefficient of +1 mean?,answerable,perfect positive correlation,BAD702-module-1-textbook,25
+16,What is an outlier?,answerable,a data value that is very different from most of the data,BAD702-module-1-textbook,2
+17,Why is the standard deviation almost twice the MAD in the state population example?,answerable,since standard deviation is sensitive to outliers,BAD702-module-1-textbook,12
+18,Who won the 2018 football world cup?,unanswerable,I don't know,,
+19,How does backpropagation work?,unanswerable,I don't know,,
+20,What is the capital of Australia?,unanswerable,I don't know,,
