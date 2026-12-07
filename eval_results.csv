@@ -1,0 +1,21 @@
+﻿id,question,type,top_distance,page_hit,keyword_hit,best_overlap,pass
+1,What is the standard deviation?,answerable,0.374,True,True,1.0,True
+2,What is variance?,answerable,0.317,False,True,0.75,True
+3,What is the interquartile range?,answerable,0.406,True,True,1.0,True
+4,What is a trimmed mean?,answerable,0.316,False,True,0.75,True
+5,What is the median absolute deviation?,answerable,0.33,True,True,1.0,True
+6,What is a percentile?,answerable,0.322,True,True,1.0,True
+7,How is the median different from the mean?,answerable,0.298,True,True,0.82,True
+8,Why is the median robust to outliers?,answerable,0.29,True,True,0.62,True
+9,Why do we divide by n - 1 when computing variance?,answerable,0.277,True,True,0.75,True
+10,Why is the standard deviation easier to interpret than variance?,answerable,0.392,True,True,0.91,True
+11,What is a weighted mean and when is it used?,answerable,0.219,True,True,0.85,True
+12,What does a boxplot show?,answerable,0.361,True,True,0.8,True
+13,What is a frequency table?,answerable,0.439,False,False,0.43,False
+14,How is a histogram different from a bar chart?,answerable,0.287,True,True,0.92,True
+15,What does a correlation coefficient of +1 mean?,answerable,0.395,True,True,1.0,True
+16,What is an outlier?,answerable,0.33,False,True,1.0,True
+17,Why is the standard deviation almost twice the MAD in the state population example?,answerable,0.395,True,True,1.0,True
+18,Who won the 2018 football world cup?,unanswerable,0.937,,,,True
+19,How does backpropagation work?,unanswerable,0.807,,,,True
+20,What is the capital of Australia?,unanswerable,0.784,,,,True
